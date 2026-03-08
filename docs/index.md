@@ -5,7 +5,7 @@ A Python utility for reading utility meter values (water, electricity, gas) with
 ## Installation
 
 ```bash
-git clone https://github.com/pashamray/meteread.git
+git clone https://github.com/meteread-lib/meteread.git
 cd meteread
 cp .env.example .env
 uv sync
